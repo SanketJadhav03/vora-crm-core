@@ -35,3 +35,31 @@ Vora is a high-performance, AI-native CRM built to demonstrate scalable architec
    ```bash
    git clone [https://github.com/your-username/vora-crm-core.git](https://github.com/your-username/vora-crm-core.git)
    cd vora-crm-core
+2. Install dependencies:
+   npm install
+3. Set up environment variables:
+   Create a .env file in the root directory:
+   DATABASE_URL="your-postgresql-url"
+   NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY="your-key"
+   CLERK_SECRET_KEY="your-secret"
+
+4. Initialize Database:
+   npx prisma db push
+
+5. Run the development server:
+   npm run dev
+   
+📈 Roadmap
+
+[ ] AI-Powered Email Drafting
+
+[ ] LinkedIn Profile Scraping Integration
+
+[ ] Multi-tenant Team Workspaces
+
+[ ] Advanced Analytics Dashboard
+
+Author: 
+   Developer - Sanket Jadhav
+
+Building scalable solutions with the Next.js ecosystem.
